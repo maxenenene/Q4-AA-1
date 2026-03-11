@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Maxene">
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form name="checkout-form" action="checkout.html" onsubmit="validateForm ();">
+            <label for="customer">Enter your name: </label>
+            <input type="text" name="customer" id="customer" required>
+
+            <br><br>
+
+            <label for="papaya">Amount of papaya(35php): </label>
+            <input type="number" name="papaya" id="papaya" min="0" max="100">
+
+            <br><br>
+
+            <label for="tomatoes">Amount of tomatoes(35php): </label>
+            <input type="number" name="tomatoes" id="tomatoes" min="0" max="100">
+
+            <br><br>
+
+            <label for="onions">Amount of onions(45php): </label>
+            <input type="number" name="onions" id="onions" min="0" max="100">
+
+            <br><br>
+
+            <label for="money">How much money do you have?  </label>
+            <input type="number" name="money" id="money" required>
+
+        <button type="submit">submit</button>
+        <button type="reset">reset</button>
+
+        </form>
+
+        <script src="checkout.js"></script>
+    </body>
+</html>
